@@ -1,0 +1,101 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import PageHero from '../components/sections/hero/PageHero.astro';
+import ScrollReveal from '../components/interactive/ScrollReveal';
+import InquiryForm from '../components/interactive/InquiryForm';
+import Button from '../components/ui/Button.astro';
+import { pageSEO } from '../data/seo';
+---
+
+<PageLayout seo={pageSEO.agricultural}>
+  <PageHero
+    title="Agricultural & Industrial Land Near Ahmedabad."
+    subtitle="The real estate beyond Ahmedabad's city limits is where the next decade of value is being created. Inspacial Realty has been tracking this belt — its prices, infrastructure timelines, and investment logic — since before most people were paying attention."
+  />
+
+  <!-- AGRICULTURAL -->
+  <section class="py-section">
+    <div class="mx-auto max-w-7xl px-6 lg:px-8">
+      <ScrollReveal client:visible>
+        <div class="mx-auto max-w-3xl">
+          <span class="mb-2 inline-block font-sans text-xs font-semibold uppercase tracking-[0.2em] text-brass-600">Land Investment</span>
+          <h2 class="font-serif text-h2 font-semibold text-charcoal-900">
+            Agricultural Land — The Long Game Worth Playing.
+          </h2>
+          <p class="mt-6 text-body-lg leading-relaxed text-charcoal-500">
+            The belt from Sanand to Bagodara, north toward Kalol, and the Dholera corridor is at a stage that mirrors what happened to Shela and Bopal fifteen years ago. We deal in agricultural land, NA plots, farm homes, and large land parcels with the same rigour we bring to residential. Title verification, legal clarity, realistic appreciation timelines.
+          </p>
+          <ul class="mt-8 grid gap-4 sm:grid-cols-2">
+            {[
+              'Agricultural land for investment and lifestyle',
+              'Farm home schemes with approved layouts',
+              'NA plots for construction',
+              'Large parcels for solar and renewable development',
+              'Land in Dholera Special Investment Region (SIR)',
+              'Weekend retreat plots within 1-2 hours of Ahmedabad',
+            ].map((item) => (
+              <li class="flex items-start gap-3 rounded-sm border border-charcoal-300/10 bg-cream-50 p-4">
+                <span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-brass-500"></span>
+                <span class="font-sans text-sm text-charcoal-700">{item}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </ScrollReveal>
+
+      <!-- Dholera callout -->
+      <ScrollReveal delay={0.15} client:visible>
+        <div class="mx-auto mt-12 max-w-3xl rounded-sm border-l-4 border-brass-500 bg-cream-50 p-6 lg:p-8">
+          <p class="font-serif text-lg font-semibold italic text-charcoal-900">
+            Dholera SIR is one of India's most significant planned investment regions. If you're considering early-stage land investment — talk to us specifically about Dholera.
+          </p>
+        </div>
+      </ScrollReveal>
+    </div>
+  </section>
+
+  <!-- INDUSTRIAL -->
+  <section class="py-section bg-cream-50" id="industrial">
+    <div class="mx-auto max-w-7xl px-6 lg:px-8">
+      <ScrollReveal client:visible>
+        <div class="mx-auto max-w-3xl">
+          <span class="mb-2 inline-block font-sans text-xs font-semibold uppercase tracking-[0.2em] text-brass-600">Industrial</span>
+          <h2 class="font-serif text-h2 font-semibold text-charcoal-900">
+            Industrial Properties — Where Gujarat's Growth is Happening.
+          </h2>
+          <p class="mt-6 text-body-lg leading-relaxed text-charcoal-500">
+            The Sanand–Bavla corridor is already home to India's largest manufacturing operations. Dholera is next. If you are a manufacturer, logistics operator, or investor — the window to buy well in this belt is closing.
+          </p>
+          <ul class="mt-8 space-y-3 font-sans text-sm text-charcoal-700">
+            <li class="flex items-start gap-3"><span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-brass-500"></span> Industrial plots — freehold and leasehold</li>
+            <li class="flex items-start gap-3"><span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-brass-500"></span> Warehousing and logistics park facilities</li>
+            <li class="flex items-start gap-3"><span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-brass-500"></span> Factory shed purchase and lease</li>
+            <li class="flex items-start gap-3"><span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-brass-500"></span> GIDC plot acquisitions and transfers</li>
+            <li class="flex items-start gap-3"><span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-brass-500"></span> Large land parcels for manufacturing plant setup</li>
+          </ul>
+          <p class="mt-6 font-sans text-sm text-charcoal-400">
+            <strong class="text-charcoal-700">Coverage:</strong> Sanand · Bavla · Changodar · Kathwada · Vatva · Naroda · Dholera
+          </p>
+          <Button href="/contact-us" variant="primary" size="md" class="mt-8">
+            Discuss Your Industrial Requirement &rarr;
+          </Button>
+        </div>
+      </ScrollReveal>
+    </div>
+  </section>
+
+  <!-- LEAD CAPTURE -->
+  <section class="py-section bg-navy-900" id="inquiry">
+    <div class="mx-auto max-w-2xl px-6 lg:px-8">
+      <h2 class="font-serif text-h2 font-semibold text-white text-center">
+        Explore Land & Industrial Opportunities.
+      </h2>
+      <p class="mt-4 text-center font-sans text-body text-white/80">
+        Agricultural, industrial, or Dholera — tell us what you're looking for.
+      </p>
+      <div class="mt-10 rounded-sm bg-white p-8 lg:p-10">
+        <InquiryForm variant="general" client:visible />
+      </div>
+    </div>
+  </section>
+</PageLayout>

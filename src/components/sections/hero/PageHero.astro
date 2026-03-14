@@ -1,0 +1,33 @@
+---
+interface Props {
+  title: string;
+  subtitle?: string;
+}
+
+const { title, subtitle } = Astro.props;
+---
+
+<section data-page-hero class="relative bg-navy-950 pt-32 pb-20 text-white lg:pt-40 lg:pb-28">
+  <div class="absolute inset-0 bg-gradient-to-b from-navy-950/50 to-navy-900"></div>
+  <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(201,169,110,0.06),transparent_70%)]"></div>
+  <div class="relative mx-auto max-w-7xl px-6 lg:px-8 text-white">
+    <h1 class="page-hero__title font-serif text-h1 font-semibold leading-tight tracking-[0.01em]">
+      {title}
+    </h1>
+    {subtitle && (
+      <p class="page-hero__subtitle mt-6 max-w-2xl font-sans text-body-lg leading-relaxed">
+        {subtitle}
+      </p>
+    )}
+  </div>
+</section>
+
+<style>
+  [data-page-hero] .page-hero__title {
+    color: var(--text-inverse) !important;
+  }
+
+  [data-page-hero] .page-hero__subtitle {
+    color: var(--text-inverse-muted) !important;
+  }
+</style>

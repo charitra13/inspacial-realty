@@ -1,0 +1,29 @@
+---
+import type { PageSEO } from '../../data/seo';
+
+interface Props {
+  seo: PageSEO;
+}
+
+const { seo } = Astro.props;
+---
+
+<title>{seo.title}</title>
+<meta name="description" content={seo.description} />
+<link rel="canonical" href={seo.canonical} />
+
+{seo.noindex && <meta name="robots" content="noindex, nofollow" />}
+
+<!-- Open Graph -->
+<meta property="og:title" content={seo.title} />
+<meta property="og:description" content={seo.description} />
+<meta property="og:url" content={seo.canonical} />
+<meta property="og:site_name" content="Inspacial Realty" />
+<meta property="og:type" content="website" />
+<meta property="og:image" content={seo.ogImage ?? 'https://www.inspacialrealty.com/images/og-default.jpg'} />
+<meta property="og:locale" content="en_IN" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={seo.title} />
+<meta name="twitter:description" content={seo.description} />

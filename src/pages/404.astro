@@ -1,0 +1,35 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import Button from '../components/ui/Button.astro';
+
+const seo = {
+  title: 'Page Not Found | Inspacial Realty',
+  description: 'The page you are looking for does not exist.',
+  h1: 'Page Not Found',
+  canonical: 'https://www.inspacialrealty.com/404',
+  noindex: true,
+};
+---
+
+<PageLayout seo={seo}>
+  <section class="relative flex min-h-[70vh] items-center bg-navy-950">
+    <div class="absolute inset-0 bg-gradient-to-b from-navy-950/50 to-navy-900"></div>
+    <div class="relative mx-auto max-w-2xl px-6 py-32 text-center lg:px-8">
+      <span class="font-serif text-8xl font-bold text-brass-300/24">404</span>
+      <h1 class="mt-4 font-serif text-h2 font-semibold text-white">
+        Page Not Found.
+      </h1>
+      <p class="mt-4 font-sans text-body-lg text-white/80">
+        The page you are looking for may have been moved or doesn't exist.
+      </p>
+      <div class="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
+        <Button href="/" variant="primary" size="lg">
+          Back to Home
+        </Button>
+        <Button href="/contact-us" variant="outline" size="lg" class="!border-white/65 !text-white hover:!border-white hover:!bg-white/10">
+          Contact Us
+        </Button>
+      </div>
+    </div>
+  </section>
+</PageLayout>

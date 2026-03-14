@@ -1,0 +1,144 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import PageHero from '../components/sections/hero/PageHero.astro';
+import ScrollReveal from '../components/interactive/ScrollReveal';
+import InquiryForm from '../components/interactive/InquiryForm';
+import Button from '../components/ui/Button.astro';
+import SectionHeading from '../components/ui/SectionHeading.astro';
+import { pageSEO } from '../data/seo';
+---
+
+<PageLayout seo={pageSEO.commercial}>
+  <PageHero
+    title="Commercial Real Estate in Ahmedabad."
+    subtitle="From a 500 sq ft office on Sindhubhavan Road to a ₹100 crore preleased asset — and from a corporate floor plate on SG Highway to a build-to-suit school campus."
+  />
+
+  <!-- PRELEASED -->
+  <section class="py-section">
+    <div class="mx-auto max-w-7xl px-6 lg:px-8">
+      <ScrollReveal client:visible>
+        <div class="grid items-start gap-12 lg:grid-cols-2 lg:gap-20">
+          <div>
+            <span class="mb-2 inline-block font-sans text-xs font-semibold uppercase tracking-[0.2em] text-brass-600">Investment Grade</span>
+            <h2 class="font-serif text-h2 font-semibold text-charcoal-900">
+              Preleased Properties — Your Money Working From Day One.
+            </h2>
+            <p class="mt-6 text-body-lg leading-relaxed text-charcoal-500">
+              A preleased property has a tenant already in place. You start receiving rental income from the day the deal closes. No vacancy period. No tenant search. No waiting.
+            </p>
+            <p class="mt-4 text-body leading-relaxed text-charcoal-500">
+              Inspacial Realty maintains a curated portfolio of preleased assets across Ahmedabad — selected for tenant stability, lease security, and location strength. We list only what we would invest in ourselves.
+            </p>
+            <ul class="mt-6 space-y-3 font-sans text-sm text-charcoal-700">
+              <li class="flex items-start gap-3"><span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-brass-500"></span> Corporate offices, bank branches, retail chains, MNCs</li>
+              <li class="flex items-start gap-3"><span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-brass-500"></span> Documented lease agreements with clear lock-in periods</li>
+              <li class="flex items-start gap-3"><span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-brass-500"></span> Rental escalation clauses of 5–15% every 2–3 years</li>
+              <li class="flex items-start gap-3"><span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-brass-500"></span> Gross yield between 5% and 9%</li>
+              <li class="flex items-start gap-3"><span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-brass-500"></span> Full legal and documentation review before any commitment</li>
+            </ul>
+            <p class="mt-6 font-sans text-xs font-medium uppercase tracking-wider text-charcoal-400">
+              Range: ₹50 Lakhs to ₹100 Crore and above
+            </p>
+            <Button href="/contact-us" variant="primary" size="md" class="mt-6">
+              View Preleased Portfolio &rarr;
+            </Button>
+          </div>
+          <!-- ROI Calculator placeholder -->
+          <div class="rounded-sm border border-brass-500/20 bg-cream-50 p-8 lg:p-10">
+            <h3 class="font-serif text-h4 font-semibold text-charcoal-900">ROI Calculator</h3>
+            <p class="mt-2 font-sans text-sm text-charcoal-500">Calculate your potential returns on preleased investments.</p>
+            <div class="mt-6 space-y-4">
+              <div>
+                <label class="block font-sans text-sm font-medium text-charcoal-700 mb-1">Investment Amount</label>
+                <input type="text" placeholder="e.g., ₹1,00,00,000" class="w-full rounded-sm border border-charcoal-400/75 bg-white px-4 py-3 font-sans text-sm text-charcoal-700 placeholder:text-charcoal-400 focus:border-brass-500 focus:outline-none focus:ring-2 focus:ring-brass-300" />
+              </div>
+              <div>
+                <label class="block font-sans text-sm font-medium text-charcoal-700 mb-1">Expected Yield (%)</label>
+                <input type="text" placeholder="e.g., 7" class="w-full rounded-sm border border-charcoal-400/75 bg-white px-4 py-3 font-sans text-sm text-charcoal-700 placeholder:text-charcoal-400 focus:border-brass-500 focus:outline-none focus:ring-2 focus:ring-brass-300" />
+              </div>
+              <div class="rounded-sm bg-navy-800 p-6 text-center">
+                <p class="font-sans text-xs uppercase tracking-wider text-white/72">Estimated Monthly Income</p>
+                <p class="mt-2 font-serif text-3xl font-bold text-brass-300">₹58,333</p>
+                <p class="mt-4 font-sans text-xs text-white/72">Based on ₹1 Cr at 7% yield</p>
+              </div>
+            </div>
+            <p class="mt-4 font-sans text-xs text-charcoal-400 italic">Interactive calculator coming soon. Contact us for a personalized projection.</p>
+          </div>
+        </div>
+      </ScrollReveal>
+    </div>
+  </section>
+
+  <!-- BUILD TO SUIT -->
+  <section class="py-section bg-cream-50">
+    <div class="mx-auto max-w-7xl px-6 lg:px-8">
+      <ScrollReveal client:visible>
+        <div class="mx-auto max-w-3xl">
+          <span class="mb-2 inline-block font-sans text-xs font-semibold uppercase tracking-[0.2em] text-brass-600">Institutional</span>
+          <h2 class="font-serif text-h2 font-semibold text-charcoal-900">
+            Build-to-Suit — For Schools, Hospitals & Institutions.
+          </h2>
+          <p class="mt-6 text-body-lg leading-relaxed text-charcoal-500">
+            Finding the right space for a school or hospital is not like finding an office. Requirements are complex, approvals are layered, and the wrong location can define the institution for decades.
+          </p>
+          <p class="mt-4 text-body leading-relaxed text-charcoal-500">
+            Inspacial Realty identifies, structures, and delivers build-to-suit solutions for educational and healthcare institutions expanding in Ahmedabad.
+          </p>
+          <ul class="mt-6 space-y-3 font-sans text-sm text-charcoal-700">
+            <li class="flex items-start gap-3"><span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-brass-500"></span> School campus builds — playschool to senior secondary</li>
+            <li class="flex items-start gap-3"><span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-brass-500"></span> Hospital and clinic infrastructure — leasehold or outright</li>
+            <li class="flex items-start gap-3"><span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-brass-500"></span> Land with zoning and approval due diligence</li>
+            <li class="flex items-start gap-3"><span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-brass-500"></span> Developer coordination and project timeline management</li>
+            <li class="flex items-start gap-3"><span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-brass-500"></span> Zero upfront cost structures available</li>
+          </ul>
+          <Button href="/contact-us" variant="primary" size="md" class="mt-8">
+            Discuss Your Institutional Requirement &rarr;
+          </Button>
+        </div>
+      </ScrollReveal>
+    </div>
+  </section>
+
+  <!-- OTHER SEGMENTS -->
+  <section class="py-section">
+    <div class="mx-auto max-w-7xl px-6 lg:px-8">
+      <SectionHeading tag="Also Available" title="Other Commercial Segments." />
+      <div class="grid gap-6 sm:grid-cols-2">
+        {[
+          { title: 'Office Spaces & Floor Plates', desc: 'Small offices to entire floor plates across Sindhubhavan Road, Bodakdev, SG Highway, Ambli, Thaltej, and SP Ring Road.' },
+          { title: 'Showrooms & Retail Spaces', desc: 'High-street showrooms, ground floor retail, branded outlets across Ahmedabad\'s premium corridors.' },
+          { title: 'Corporate Leasing', desc: 'End-to-end leasing for businesses relocating or expanding in Ahmedabad. 2,000 sq ft to entire buildings.' },
+          { title: 'Commercial Land', desc: 'Large commercial parcels for development, malls, logistics, or institutional use. Full 50km radius coverage.' },
+        ].map((item, i) => (
+          <ScrollReveal delay={i * 0.08} client:visible>
+            <div class="rounded-sm border border-charcoal-300/10 bg-white p-8 transition-all hover:border-brass-500/20 hover:shadow-lg hover:shadow-navy-900/5">
+              <h3 class="font-serif text-h4 font-semibold text-charcoal-900">{item.title}</h3>
+              <p class="mt-3 font-sans text-sm leading-relaxed text-charcoal-500">{item.desc}</p>
+            </div>
+          </ScrollReveal>
+        ))}
+      </div>
+      <div class="mt-10">
+        <p class="font-sans text-sm text-charcoal-400">
+          <strong class="text-charcoal-700">Area Coverage:</strong> Sindhubhavan Road · Bodakdev · Ambli · SG Highway · Vaishnodevi · Gota · Vastrapur · Thaltej · Bopal · South Bopal · SP Ring Road · Shela · Satellite · Prahlad Nagar
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEAD CAPTURE -->
+  <section class="py-section bg-navy-900" id="inquiry">
+    <div class="mx-auto max-w-2xl px-6 lg:px-8">
+      <h2 class="font-serif text-h2 font-semibold text-white text-center">
+        Explore Commercial Opportunities.
+      </h2>
+      <p class="mt-4 text-center font-sans text-body text-white/80">
+        Whether it's an office, preleased asset, or build-to-suit — we'll find the right option for you.
+      </p>
+      <div class="mt-10 rounded-sm bg-white p-8 lg:p-10">
+        <InquiryForm variant="commercial" client:visible />
+      </div>
+    </div>
+  </section>
+</PageLayout>

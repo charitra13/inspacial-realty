@@ -1,0 +1,36 @@
+---
+interface Props {
+  href?: string;
+  variant?: 'primary' | 'secondary' | 'outline' | 'ghost';
+  size?: 'sm' | 'md' | 'lg';
+  class?: string;
+  [key: string]: any;
+}
+
+const { href, variant = 'primary', size = 'md', class: className, ...rest } = Astro.props;
+
+const Tag = href ? 'a' : 'button';
+
+const baseClasses = 'inline-flex min-h-11 items-center justify-center rounded-sm font-sans font-semibold tracking-[0.02em] transition-all duration-200 disabled:cursor-not-allowed disabled:opacity-60';
+
+const variants: Record<string, string> = {
+  primary: 'bg-brass-500 text-white hover:bg-brass-600 active:bg-brass-700',
+  secondary: 'bg-navy-800 text-white hover:bg-navy-700',
+  outline: 'border border-brass-600 text-brass-700 hover:bg-brass-700 hover:text-white',
+  ghost: 'text-white/85 hover:text-white hover:bg-white/12',
+};
+
+const sizes: Record<string, string> = {
+  sm: 'px-4 py-2.5 text-sm',
+  md: 'px-6 py-3 text-sm',
+  lg: 'px-8 py-4 text-base',
+};
+---
+
+<Tag
+  href={href}
+  class:list={[baseClasses, variants[variant], sizes[size], className]}
+  {...rest}
+>
+  <slot />
+</Tag>

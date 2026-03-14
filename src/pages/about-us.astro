@@ -1,0 +1,106 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import PageHero from '../components/sections/hero/PageHero.astro';
+import SectionHeading from '../components/ui/SectionHeading.astro';
+import ScrollReveal from '../components/interactive/ScrollReveal';
+import { pageSEO } from '../data/seo';
+import { team } from '../data/team';
+---
+
+<PageLayout seo={pageSEO.about}>
+  <PageHero
+    title="About Inspacial Realty — West Ahmedabad's Property Consultants."
+    subtitle="A family that spent three decades understanding real estate — and a new generation that brought that expertise to Ahmedabad with honesty, clarity, and a genuine commitment to getting it right."
+  />
+
+  <!-- THE STORY -->
+  <section class="py-section">
+    <div class="mx-auto max-w-7xl px-6 lg:px-8">
+      <div class="mx-auto max-w-3xl">
+        <ScrollReveal client:visible>
+          <span class="mb-4 inline-block font-sans text-xs font-semibold uppercase tracking-[0.2em] text-brass-600">Our Story</span>
+          <h2 class="font-serif text-h2 font-semibold text-charcoal-900">Where It All Began.</h2>
+        </ScrollReveal>
+
+        <ScrollReveal delay={0.1} client:visible>
+          <div class="mt-8 space-y-6 font-sans text-body-lg leading-relaxed text-charcoal-500">
+            <p>The Dad family did not stumble into real estate. They built their lives around it.</p>
+            <p>Mr. Suresh Chandra Dad and Mr. Mukesh Dad began in Bhilwara, Rajasthan — where the property market ran on relationships, ground-level knowledge, and earned trust. Over three decades, they didn't just consult. They developed residential colonies from the ground up. They traded land. They built communities. They made every mistake worth making — early enough to learn from — and developed a depth of real estate knowledge that simply cannot come from a textbook or a training program.</p>
+            <p>Naman Dad completed his BSc in Management and Marketing at Royal Holloway University of London in 2021. He returned to India not to start fresh, but to build forward — bringing structured thinking and international perspective to a market he had watched his family navigate his entire life.</p>
+            <p>Inspacial Realty began operating in Ahmedabad in 2019. The firm chose to go deep before going wide — establishing itself as the most trusted consultancy within Iscon Platinum, one of West Ahmedabad's most respected gated communities, before expanding across the city.</p>
+            <p>Today, Inspacial Realty covers all four sectors of real estate across a 50-kilometre radius of Ahmedabad, works with 11+ established developers as an authorized channel partner, and handles requirements from first-time homebuyers to institutional investors and HNI clients.</p>
+            <p>The firm is small by design. Every client speaks to someone who knows the market personally. Nothing is outsourced. Nothing is automated.</p>
+          </div>
+        </ScrollReveal>
+
+        <ScrollReveal delay={0.2} client:visible>
+          <blockquote class="mt-12 border-l-2 border-brass-500 pl-6">
+            <p class="font-serif text-xl italic text-charcoal-700 md:text-2xl">
+              "We are fair as a glass bottle. What you see is exactly what you get."
+            </p>
+            <cite class="mt-4 block font-sans text-sm font-semibold not-italic text-charcoal-900">
+              — Naman Dad, Founder, Inspacial Realty
+            </cite>
+          </blockquote>
+        </ScrollReveal>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHILOSOPHY -->
+  <section class="py-section bg-cream-50">
+    <div class="mx-auto max-w-7xl px-6 lg:px-8">
+      <SectionHeading tag="Philosophy" title="What We Stand For." />
+      <div class="grid gap-12 lg:grid-cols-3 lg:gap-8">
+        {[
+          {
+            num: '01',
+            title: 'We invest where we advise.',
+            body: 'This is not a metaphor. The Dad family actively participates in the same market they advise clients on. When we recommend a plot in South Bopal or a preleased asset on SG Highway, we speak from the same perspective as an investor — because we are investors. That accountability changes everything.',
+          },
+          {
+            num: '02',
+            title: 'Both sides win, or we don\'t close.',
+            body: 'A transaction where only one party is satisfied is a delayed problem. We have walked away from deals that would have earned significant commissions, because the terms were not right for one side. Long-term trust is not built on short-term pressure.',
+          },
+          {
+            num: '03',
+            title: 'The law is not a formality.',
+            body: 'We operate entirely within the law. Every transaction is documented, every clause is explained, and every client leaves with complete clarity on what they have signed. No surprises at registration. No calls from lawyers months later.',
+          },
+        ].map((pillar, i) => (
+          <ScrollReveal delay={i * 0.1} client:visible>
+            <div>
+              <span class="font-serif text-5xl font-bold text-brass-300/40">{pillar.num}</span>
+              <h3 class="mt-4 font-serif text-h4 font-semibold text-charcoal-900">{pillar.title}</h3>
+              <p class="mt-4 font-sans text-sm leading-relaxed text-charcoal-500">{pillar.body}</p>
+            </div>
+          </ScrollReveal>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="py-section">
+    <div class="mx-auto max-w-7xl px-6 lg:px-8">
+      <SectionHeading tag="The Team" title="People You'll Work With." align="center" />
+      <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+        {team.map((member, i) => (
+          <ScrollReveal delay={i * 0.08} client:visible>
+            <div class="group rounded-sm border border-charcoal-300/10 bg-white p-8 transition-all hover:border-brass-500/20 hover:shadow-lg hover:shadow-navy-900/5">
+              <div class="mb-6 flex h-20 w-20 items-center justify-center rounded-full bg-navy-800">
+                <span class="font-serif text-2xl font-bold text-brass-300">
+                  {member.name.split(' ').map(n => n[0]).join('').slice(0, 2)}
+                </span>
+              </div>
+              <h3 class="font-serif text-h4 font-semibold text-charcoal-900">{member.name}</h3>
+              <p class="mt-1 font-sans text-sm font-medium text-brass-600">{member.title}</p>
+              <p class="mt-4 font-sans text-sm leading-relaxed text-charcoal-500">{member.bio}</p>
+            </div>
+          </ScrollReveal>
+        ))}
+      </div>
+    </div>
+  </section>
+</PageLayout>

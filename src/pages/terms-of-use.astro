@@ -1,0 +1,38 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import PageHero from '../components/sections/hero/PageHero.astro';
+import { pageSEO } from '../data/seo';
+---
+
+<PageLayout seo={pageSEO.terms}>
+  <PageHero title="Terms of Use" />
+
+  <section class="py-section">
+    <div class="mx-auto max-w-3xl px-6 lg:px-8">
+      <div class="prose prose-charcoal font-sans text-body leading-relaxed text-charcoal-500 [&_h2]:font-serif [&_h2]:text-h4 [&_h2]:font-semibold [&_h2]:text-charcoal-900 [&_h2]:mt-10 [&_h2]:mb-4 [&_p]:mb-4">
+        <p><strong>Last updated:</strong> March 2026</p>
+
+        <h2>Acceptance of Terms</h2>
+        <p>By accessing and using this website (inspacialrealty.com), you accept and agree to be bound by the terms and provision of this agreement.</p>
+
+        <h2>Property Information Disclaimer</h2>
+        <p>All information provided on this website regarding properties, including prices, specifications, availability, and images, is subject to verification. Prices are indicative and subject to change without notice. Inspacial Realty does not guarantee the accuracy or completeness of any property information displayed.</p>
+
+        <h2>No Warranty</h2>
+        <p>The information on this website is provided "as is" without any representations or warranties, express or implied. Inspacial Realty makes no representations or warranties in relation to the property information on this website.</p>
+
+        <h2>Intellectual Property</h2>
+        <p>All content on this website, including text, graphics, logos, and images, is the property of Inspacial Realty and is protected by copyright laws.</p>
+
+        <h2>Limitation of Liability</h2>
+        <p>Inspacial Realty shall not be liable for any loss or damage arising from the use of this website or reliance on any information provided herein.</p>
+
+        <h2>Governing Law</h2>
+        <p>These terms shall be governed by and construed in accordance with the laws of India. Any disputes shall be subject to the exclusive jurisdiction of the courts of Ahmedabad, Gujarat.</p>
+
+        <h2>Contact</h2>
+        <p>For questions regarding these Terms, contact us at info@inspacialrealty.com.</p>
+      </div>
+    </div>
+  </section>
+</PageLayout>

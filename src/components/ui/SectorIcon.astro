@@ -1,0 +1,56 @@
+---
+type SectorIconName = 'house' | 'buildings' | 'plant' | 'factory';
+
+interface Props {
+  name: SectorIconName;
+  class?: string;
+}
+
+const { name, class: className } = Astro.props;
+---
+
+<span
+  class:list={[
+    'inline-flex h-12 w-12 items-center justify-center rounded-full border border-brass-200 bg-cream-50 text-brass-600 transition-colors group-hover:border-brass-300 group-hover:text-brass-700',
+    className,
+  ]}
+  aria-hidden="true"
+>
+  {name === 'house' && (
+    <svg viewBox="0 0 256 256" fill="none" class="h-6 w-6" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M32 112 128 40l96 72" />
+      <path d="M56 96v112h144V96" />
+      <path d="M104 208v-64h48v64" />
+    </svg>
+  )}
+  {name === 'buildings' && (
+    <svg viewBox="0 0 256 256" fill="none" class="h-6 w-6" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M32 208h192" />
+      <path d="M48 96h64v112H48z" />
+      <path d="M144 48h64v160h-64z" />
+      <path d="M72 128h16" />
+      <path d="M72 160h16" />
+      <path d="M168 80h16" />
+      <path d="M168 112h16" />
+      <path d="M168 144h16" />
+    </svg>
+  )}
+  {name === 'plant' && (
+    <svg viewBox="0 0 256 256" fill="none" class="h-6 w-6" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M128 216V120" />
+      <path d="M128 152c-56 0-88-36-88-88 52 0 88 32 88 88Z" />
+      <path d="M128 136c0-48 32-80 80-80 0 48-32 80-80 80Z" />
+      <path d="M88 216h80" />
+    </svg>
+  )}
+  {name === 'factory' && (
+    <svg viewBox="0 0 256 256" fill="none" class="h-6 w-6" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M24 208h208" />
+      <path d="M40 208V104l56 32v-32l56 32V64h40v144" />
+      <path d="M176 64V32h24v32" />
+      <path d="M72 168h16" />
+      <path d="M112 168h16" />
+      <path d="M152 168h16" />
+    </svg>
+  )}
+</span>

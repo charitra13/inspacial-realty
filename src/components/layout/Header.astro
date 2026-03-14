@@ -1,0 +1,75 @@
+---
+import { NAV_LINKS, SITE } from '../../lib/constants';
+import MobileMenu from '../interactive/MobileMenu';
+
+const currentPath = Astro.url.pathname;
+const primaryNavLinks = NAV_LINKS.filter((link) => link.href !== '/contact-us');
+---
+
+<header
+  class="fixed top-0 left-0 right-0 z-50 transition-all duration-300"
+  id="site-header"
+>
+  <div class="mx-auto max-w-7xl px-6 lg:px-8">
+    <div class="flex h-20 items-center justify-between">
+      <!-- Logo -->
+      <a href="/" class="group flex items-center gap-3">
+        <span class="font-serif text-2xl font-bold tracking-[0.012em] text-white transition-colors group-hover:text-brass-300">
+          INSPACIAL
+        </span>
+        <span class="hidden font-sans text-xs font-medium uppercase tracking-[0.2em] text-white/84 sm:inline">
+          Realty
+        </span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden items-center gap-1 lg:flex" aria-label="Main navigation">
+        {primaryNavLinks.map((link) => (
+          <a
+            href={link.href}
+            class:list={[
+              'relative px-4 py-2 font-sans text-sm font-medium transition-colors',
+              currentPath === link.href || (link.href !== '/' && currentPath.startsWith(link.href))
+                ? 'text-brass-300'
+                : 'text-white/88 hover:text-white',
+            ]}
+          >
+            {link.label}
+            {(currentPath === link.href || (link.href !== '/' && currentPath.startsWith(link.href))) && (
+              <span class="absolute bottom-0 left-4 right-4 h-px bg-brass-500" />
+            )}
+          </a>
+        ))}
+        <a
+          href="/contact-us"
+          class="ml-4 inline-flex min-h-11 items-center rounded-sm bg-brass-500 px-5 py-2.5 font-sans text-sm font-semibold text-white transition-all hover:bg-brass-600"
+        >
+          Get in Touch
+        </a>
+      </nav>
+
+      <!-- Mobile Menu (React Island) -->
+      <div class="lg:hidden">
+        <MobileMenu client:media="(max-width: 1023px)" />
+      </div>
+    </div>
+  </div>
+</header>
+
+<script>
+  const header = document.getElementById('site-header');
+  if (header) {
+    let lastScroll = 0;
+    const onScroll = () => {
+      const scrollY = window.scrollY;
+      if (scrollY > 80) {
+        header.classList.add('bg-navy-900/95', 'backdrop-blur-md', 'shadow-lg');
+      } else {
+        header.classList.remove('bg-navy-900/95', 'backdrop-blur-md', 'shadow-lg');
+      }
+      lastScroll = scrollY;
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+</script>

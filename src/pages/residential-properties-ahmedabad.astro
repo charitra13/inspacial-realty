@@ -1,0 +1,139 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import PageHero from '../components/sections/hero/PageHero.astro';
+import ScrollReveal from '../components/interactive/ScrollReveal';
+import InquiryForm from '../components/interactive/InquiryForm';
+import Button from '../components/ui/Button.astro';
+import { pageSEO } from '../data/seo';
+---
+
+<PageLayout seo={pageSEO.residential}>
+  <PageHero
+    title="Residential Properties in West Ahmedabad."
+    subtitle="From your first apartment to your forever villa — across every locality, lifestyle, and budget in Ahmedabad's most sought-after residential markets."
+  />
+
+  <!-- LUXURY -->
+  <section class="py-section">
+    <div class="mx-auto max-w-7xl px-6 lg:px-8">
+      <ScrollReveal client:visible>
+        <div class="grid items-start gap-12 lg:grid-cols-2 lg:gap-20">
+          <div>
+            <span class="mb-2 inline-block font-sans text-xs font-semibold uppercase tracking-[0.2em] text-brass-600">Premium Segment</span>
+            <h2 class="font-serif text-h2 font-semibold text-charcoal-900">
+              Luxury Residential — For Those Who Refuse to Settle.
+            </h2>
+            <p class="mt-6 text-body-lg leading-relaxed text-charcoal-500">
+              Inspacial Realty's roots are in Iscon Platinum — one of West Ahmedabad's most prestigious gated communities. We know this market from the inside. We know which floors command premiums and why. We know the right price — because we have negotiated it, again and again, for clients who trusted us completely.
+            </p>
+            <p class="mt-4 text-body leading-relaxed text-charcoal-500">
+              That depth extends across the entire luxury belt: Ambli, Thaltej, South Bopal, Shela, and Linking Road.
+            </p>
+          </div>
+          <div class="rounded-sm bg-cream-50 p-8 lg:p-10">
+            <ul class="space-y-3 font-sans text-sm text-charcoal-700">
+              <li class="flex items-start gap-3"><span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-brass-500"></span> 3, 4 & 5 BHK Premium Apartments</li>
+              <li class="flex items-start gap-3"><span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-brass-500"></span> Signature Villas & Bungalows</li>
+              <li class="flex items-start gap-3"><span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-brass-500"></span> Premium Row Houses</li>
+              <li class="flex items-start gap-3"><span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-brass-500"></span> Penthouse & Sky Suites</li>
+              <li class="flex items-start gap-3"><span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-brass-500"></span> Luxury Rentals & Long-Term Lease</li>
+            </ul>
+            <p class="mt-6 font-sans text-xs font-medium uppercase tracking-wider text-charcoal-400">
+              Ticket size: ₹1.5 Crore and above
+            </p>
+            <Button href="/contact-us" variant="primary" size="md" class="mt-6">
+              Browse Luxury Homes &rarr;
+            </Button>
+          </div>
+        </div>
+      </ScrollReveal>
+    </div>
+  </section>
+
+  <!-- AFFORDABLE -->
+  <section class="py-section bg-cream-50">
+    <div class="mx-auto max-w-7xl px-6 lg:px-8">
+      <ScrollReveal client:visible>
+        <div class="grid items-start gap-12 lg:grid-cols-2 lg:gap-20">
+          <div class="order-2 lg:order-1 rounded-sm bg-white p-8 lg:p-10">
+            <ul class="space-y-3 font-sans text-sm text-charcoal-700">
+              <li class="flex items-start gap-3"><span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-brass-500"></span> 1, 2 & 3 BHK Apartments</li>
+              <li class="flex items-start gap-3"><span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-brass-500"></span> Ready to Move & Under Construction</li>
+              <li class="flex items-start gap-3"><span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-brass-500"></span> Affordable Plots & NA Plots</li>
+              <li class="flex items-start gap-3"><span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-brass-500"></span> Rental Properties</li>
+              <li class="flex items-start gap-3"><span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-brass-500"></span> Budget Villas & Row Houses</li>
+            </ul>
+            <p class="mt-6 font-sans text-xs font-medium uppercase tracking-wider text-charcoal-400">
+              Ticket size: ₹40 Lakhs to ₹1.5 Crore
+            </p>
+            <Button href="/contact-us" variant="primary" size="md" class="mt-6">
+              Browse Affordable Homes &rarr;
+            </Button>
+          </div>
+          <div class="order-1 lg:order-2">
+            <span class="mb-2 inline-block font-sans text-xs font-semibold uppercase tracking-[0.2em] text-brass-600">Value Segment</span>
+            <h2 class="font-serif text-h2 font-semibold text-charcoal-900">
+              Smart Homes at the Right Price. In the Right Location.
+            </h2>
+            <p class="mt-6 text-body-lg leading-relaxed text-charcoal-500">
+              The best affordable property is not the cheapest. It is the one that appreciates fastest, sits near the right infrastructure, and gives the most for your investment. That is what we focus on.
+            </p>
+          </div>
+        </div>
+      </ScrollReveal>
+    </div>
+  </section>
+
+  <!-- PLOTS & WEEKEND HOMES -->
+  <section class="py-section">
+    <div class="mx-auto max-w-7xl px-6 lg:px-8">
+      <ScrollReveal client:visible>
+        <div class="mx-auto max-w-3xl text-center">
+          <span class="mb-2 inline-block font-sans text-xs font-semibold uppercase tracking-[0.2em] text-brass-600">Land & Plots</span>
+          <h2 class="font-serif text-h2 font-semibold text-charcoal-900">
+            The Investment the City Hasn't Caught Up With Yet.
+          </h2>
+          <p class="mt-6 text-body-lg leading-relaxed text-charcoal-500">
+            The Sanand–Bagodara–Thol–Viramgam–Kalol corridor is expanding rapidly, and early buyers are seeing appreciation that no gated society can match. We know this land. We have invested in it. We bring you opportunities before they reach the open market.
+          </p>
+        </div>
+      </ScrollReveal>
+      <ScrollReveal delay={0.15} client:visible>
+        <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {[
+            'Residential plots in West Ahmedabad growth zones',
+            'Weekend farm home schemes near Sanand & Thol',
+            'NA plots with clear title and legal verification',
+            'Farm land for lifestyle, investment, and agricultural use',
+            'Large parcels for private parties and developers',
+          ].map((item) => (
+            <div class="flex items-start gap-3 rounded-sm border border-charcoal-300/10 bg-white p-5">
+              <span class="mt-0.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-brass-500"></span>
+              <span class="font-sans text-sm text-charcoal-700">{item}</span>
+            </div>
+          ))}
+        </div>
+      </ScrollReveal>
+      <div class="mt-10 text-center">
+        <Button href="/contact-us" variant="primary" size="lg">
+          Enquire About Plots & Land &rarr;
+        </Button>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEAD CAPTURE -->
+  <section class="py-section bg-navy-900" id="inquiry">
+    <div class="mx-auto max-w-2xl px-6 lg:px-8">
+      <h2 class="font-serif text-h2 font-semibold text-white text-center">
+        Find Your Home in West Ahmedabad.
+      </h2>
+      <p class="mt-4 text-center font-sans text-body text-white/80">
+        Tell us what you're looking for — our team will reach out within 15 minutes.
+      </p>
+      <div class="mt-10 rounded-sm bg-white p-8 lg:p-10">
+        <InquiryForm variant="residential" client:visible />
+      </div>
+    </div>
+  </section>
+</PageLayout>

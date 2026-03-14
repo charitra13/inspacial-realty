@@ -1,0 +1,137 @@
+@import url("https://fonts.googleapis.com/css2?family=Cal+Sans&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #09111d;
+  --color-navy-900: #0f1a2e;
+  --color-navy-800: #172744;
+  --color-navy-700: #223659;
+  --color-navy-600: #304a74;
+
+  --color-brass-700: #5e4215;
+  --color-brass-600: #6c4d1c;
+  --color-brass-500: #7c5a24;
+  --color-brass-400: #a47d44;
+  --color-brass-300: #ccb180;
+  --color-brass-200: #f1e5c9;
+
+  --color-charcoal-900: #171311;
+  --color-charcoal-700: #322c25;
+  --color-charcoal-500: #5d564a;
+  --color-charcoal-400: #6f685c;
+  --color-charcoal-300: #a79f92;
+
+  --color-cream-50: #fcfaf6;
+  --color-cream-100: #f5efe4;
+  --color-cream-200: #eadfcd;
+
+  --font-serif: "Cal Sans", sans-serif;
+  --font-sans: "IBM Plex Sans", sans-serif;
+
+  --text-display: 4.5rem;
+  --text-h1: 3.5rem;
+  --text-h2: 2.5rem;
+  --text-h3: 1.75rem;
+  --text-h4: 1.25rem;
+  --text-body-lg: 1.125rem;
+  --text-body: 1rem;
+  --text-sm: 0.875rem;
+  --text-xs: 0.75rem;
+
+  --spacing-section: 7rem;
+  --spacing-section-sm: 4.5rem;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+:root {
+  color-scheme: light;
+  --surface-page: #ffffff;
+  --surface-subtle: var(--color-cream-50);
+  --surface-elevated: #ffffff;
+  --text-strong: var(--color-charcoal-900);
+  --text-body: var(--color-charcoal-700);
+  --text-muted: var(--color-charcoal-500);
+  --text-soft: var(--color-charcoal-400);
+  --text-inverse: rgba(255, 255, 255, 0.96);
+  --text-inverse-muted: rgba(255, 255, 255, 0.84);
+  --text-inverse-soft: rgba(255, 255, 255, 0.72);
+  --text-inverse-faint: rgba(255, 255, 255, 0.6);
+  --focus-ring: var(--color-brass-400);
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--text-body);
+  background-color: var(--surface-page);
+  background-image: linear-gradient(180deg, rgba(241, 229, 201, 0.18), transparent 18rem);
+  line-height: 1.7;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-serif);
+  color: var(--text-strong);
+  line-height: 1.02;
+  letter-spacing: 0.01em;
+  text-wrap: balance;
+}
+
+p,
+li,
+label,
+input,
+textarea,
+select,
+button {
+  letter-spacing: 0.01em;
+}
+
+.cal-sans-regular {
+  font-family: "Cal Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+::selection {
+  background-color: var(--color-brass-300);
+  color: var(--color-navy-950);
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
+@media (prefers-contrast: more) {
+  :root {
+    --text-muted: var(--color-charcoal-700);
+    --text-soft: var(--color-charcoal-500);
+    --text-inverse-muted: rgba(255, 255, 255, 0.92);
+    --text-inverse-soft: rgba(255, 255, 255, 0.84);
+    --text-inverse-faint: rgba(255, 255, 255, 0.76);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

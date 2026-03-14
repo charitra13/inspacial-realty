@@ -1,0 +1,7 @@
+---
+import { getRealEstateAgentSchema } from '../../lib/schema';
+
+const schema = getRealEstateAgentSchema();
+---
+
+<script type="application/ld+json" set:html={JSON.stringify(schema)} />

@@ -1,0 +1,38 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import PageHero from '../components/sections/hero/PageHero.astro';
+import { pageSEO } from '../data/seo';
+---
+
+<PageLayout seo={pageSEO.privacy}>
+  <PageHero title="Privacy Policy" />
+
+  <section class="py-section">
+    <div class="mx-auto max-w-3xl px-6 lg:px-8">
+      <div class="prose prose-charcoal font-sans text-body leading-relaxed text-charcoal-500 [&_h2]:font-serif [&_h2]:text-h4 [&_h2]:font-semibold [&_h2]:text-charcoal-900 [&_h2]:mt-10 [&_h2]:mb-4 [&_h3]:font-sans [&_h3]:text-base [&_h3]:font-semibold [&_h3]:text-charcoal-700 [&_p]:mb-4">
+        <p><strong>Last updated:</strong> March 2026</p>
+
+        <h2>Introduction</h2>
+        <p>Inspacial Realty ("we," "our," or "us") respects your privacy and is committed to protecting the personal data you share with us. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website inspacialrealty.com.</p>
+
+        <h2>Information We Collect</h2>
+        <p>We may collect personal information that you voluntarily provide to us through our inquiry forms, including your name, phone number, email address, property preferences, and budget range.</p>
+
+        <h2>How We Use Your Information</h2>
+        <p>We use the information we collect to respond to your property inquiries, provide personalized property recommendations, communicate with you regarding our services, and improve our website and services.</p>
+
+        <h2>Data Sharing</h2>
+        <p>We do not sell, trade, or rent your personal information to third parties. Your details are used exclusively for your property requirement and will never be shared without your explicit consent.</p>
+
+        <h2>Cookies</h2>
+        <p>Our website may use cookies and similar tracking technologies to enhance your browsing experience and analyze website traffic. You can control cookies through your browser settings.</p>
+
+        <h2>Data Security</h2>
+        <p>We implement appropriate technical and organizational measures to protect your personal data against unauthorized access, alteration, disclosure, or destruction.</p>
+
+        <h2>Contact Us</h2>
+        <p>If you have questions about this Privacy Policy, please contact us at info@inspacialrealty.com.</p>
+      </div>
+    </div>
+  </section>
+</PageLayout>

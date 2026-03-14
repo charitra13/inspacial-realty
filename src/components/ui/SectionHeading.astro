@@ -1,0 +1,43 @@
+---
+interface Props {
+  tag?: string;
+  title: string;
+  subtitle?: string;
+  align?: 'left' | 'center';
+  light?: boolean;
+}
+
+const { tag, title, subtitle, align = 'left', light = false } = Astro.props;
+---
+
+<div class:list={[align === 'center' && 'text-center', 'mb-12 lg:mb-16']}>
+  {tag && (
+    <span
+      class:list={[
+        'mb-4 inline-block font-sans text-xs font-semibold uppercase tracking-[0.2em]',
+        light ? 'text-brass-300' : 'text-brass-600',
+      ]}
+    >
+      {tag}
+    </span>
+  )}
+  <h2
+    class:list={[
+      'font-serif text-h2 font-semibold leading-tight tracking-[0.012em]',
+      light ? 'text-white' : 'text-charcoal-900',
+    ]}
+  >
+    {title}
+  </h2>
+  {subtitle && (
+    <p
+      class:list={[
+        'mt-4 max-w-2xl text-body-lg leading-relaxed',
+        light ? 'text-white/84' : 'text-charcoal-500',
+        align === 'center' && 'mx-auto',
+      ]}
+    >
+      {subtitle}
+    </p>
+  )}
+</div>

@@ -1,0 +1,42 @@
+---
+import '../styles/global.css';
+import SEOHead from '../components/seo/SEOHead.astro';
+import SchemaMarkup from '../components/seo/SchemaMarkup.astro';
+import type { PageSEO } from '../data/seo';
+
+interface Props {
+  seo: PageSEO;
+}
+
+const { seo } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1B2A4A" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/images/logo.svg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <SEOHead seo={seo} />
+    <SchemaMarkup />
+
+    <!-- GA4 placeholder — replace MEASUREMENT_ID before launch -->
+    <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-MEASUREMENT_ID"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-MEASUREMENT_ID');
+    </script> -->
+  </head>
+  <body class="overflow-x-hidden">
+    <slot />
+  </body>
+</html>
